@@ -1,0 +1,29 @@
+server:
+  port: 5000
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/campus_book_db?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=UTF-8&allowPublicKeyRetrieval=true
+    username: root
+    password: Ggq20050825.
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+  servlet:
+    multipart:
+      max-file-size: 16MB
+      max-request-size: 16MB
+
+# JWT
+jwt:
+  secret: campus-book-system-secret-key-2026-campus-book-system-secret-key-2026
+  expiration: 86400000
+
+# Upload
+upload:
+  path: ./uploads/

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="280" viewBox="0 0 200 280">
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="280" fill="url(#bg8)" rx="8"/>
+  <rect x="15" y="15" width="170" height="250" fill="none" stroke="#8b4513" stroke-width="2" opacity="0.3" rx="4"/>
+  <text x="100" y="120" font-family="Arial, sans-serif" font-size="16" fill="#8b4513" text-anchor="middle" font-weight="bold">经济学原理</text>
+  <line x1="50" y1="145" x2="150" y2="145" stroke="#8b4513" stroke-width="1" opacity="0.5"/>
+  <text x="100" y="175" font-family="Arial, sans-serif" font-size="11" fill="#8b4513" text-anchor="middle" opacity="0.7">曼昆 著</text>
+  <text x="100" y="200" font-family="Arial, sans-serif" font-size="11" fill="#8b4513" text-anchor="middle" opacity="0.7">微观经济学分册</text>
+</svg>
